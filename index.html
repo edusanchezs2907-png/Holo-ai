@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#061321"><title>HOLO AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="orb"></span><div><b>HOLO AI</b><small>INTERFAZ HOLOGRÁFICA</small></div></div><span class="status">● SISTEMA LISTO</span></header>
+<main>
+<section class="stage">
+  <video id="camera" autoplay playsinline muted></video>
+  <div class="scan"></div>
+  <div class="stage-label" id="cameraLabel">CÁMARA DESACTIVADA</div>
+  <div id="object" class="holo-object"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="hint" id="hint">Activa la cámara para comenzar</div>
+</section>
+<div class="controls">
+<button id="cameraBtn" class="primary">◉ ACTIVAR CÁMARA</button>
+<button id="rotateBtn">⟳ GIRAR</button><button id="sizeBtn">＋ TAMAÑO</button>
+</div>
+<section class="panel">
+  <button class="panel-title" id="chatToggle">☰ CHAT IA <span>ABRIR</span></button>
+  <div id="chat" class="chat hidden">
+    <div class="bubble ai">¡Hola! Soy el asistente de HOLO AI. Esta versión inicial funciona como demostración. Luego conectaremos una IA para responder preguntas y generar modelos 3D.</div>
+    <div id="messages"></div>
+    <form id="chatForm"><input id="chatInput" placeholder="Escribe tu pregunta..." autocomplete="off"><button>➤</button></form>
+  </div>
+</section>
+<p class="foot">PROTOTIPO 1.0 · La cámara se procesa en el dispositivo.</p>
+</main>
+<script src="app.js"></script>
+</body></html>
